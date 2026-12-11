@@ -1,0 +1,6 @@
+# Copy the relevant lines into your (git-ignored) local.properties file.
+# Android Studio generates sdk.dir automatically.
+sdk.dir=/path/to/Android/Sdk
+
+# Free key from https://finnhub.io/register. Leave empty to use DEMO mode only.
+FINNHUB_API_KEY=your_finnhub_api_key_here
